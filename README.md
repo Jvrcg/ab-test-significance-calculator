@@ -1,5 +1,3 @@
-# ab-test-significance-calculator
-ab-test-significance-calculator-for-all
 # A/B Test Statistical Significance Calculator
 
 A free, browser-based calculator built for performance marketers who need to know when a test has enough data to call a winner -- and when to keep running.
